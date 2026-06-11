@@ -1,0 +1,27 @@
+# ── Foundry ───────────────────────────────────────────────
+out/
+cache/
+broadcast/
+*.gcda
+
+# ── Node / deps (if PoCs are run against a local checkout) ─
+node_modules/
+lib/
+
+# ── Secrets / env ─────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Coverage ──────────────────────────────────────────────
+lcov.info
+coverage/
+
+# ── Editors / OS ──────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

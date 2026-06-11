@@ -1,0 +1,9 @@
+# Normalize line endings across platforms
+* text=auto eol=lf
+
+# Make GitHub Linguist report this as a Solidity/security repo, not "Markdown only"
+*.sol linguist-language=Solidity
+poc/*.t.sol linguist-detectable=true
+
+# Treat the report as documentation, not source, in language stats
+*.md linguist-documentation=true
